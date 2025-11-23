@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CAR SPACE.COM — AI Racing</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>CAR SPACE.COM</h1>
+    <p class="tag">Race AI-driven cars — choose difficulty, area, and push the accelerator!</p>
+  </header>
+
+  <main class="container">
+    <section class="controls" aria-labelledby="controls-heading">
+      <h2 id="controls-heading">Race Controls</h2>
+
+      <label for="difficulty">Difficulty</label>
+      <select id="difficulty" aria-label="Choose difficulty">
+        <option value="easy">Easy</option>
+        <option value="medium" selected>Medium</option>
+        <option value="hard">Hard</option>
+      </select>
+
+      <label for="area">Area</label>
+      <select id="area" aria-label="Choose race area">
+        <option value="city">City</option>
+        <option value="desert">Desert</option>
+        <option value="space">Space</option>
+      </select>
+
+      <button id="accelerate" class="btn">Accelerate (press repeatedly)</button>
+  <button id="muteToggle" class="btn mute" aria-pressed="false">Mute</button>
+
+      <div class="metrics" aria-live="polite">
+        <div>Speed: <span id="speed">0</span></div>
+        <div>Distance: <span id="distance">0</span></div>
+      </div>
+    </section>
+
+    <section class="track" aria-label="Race track">
+      <canvas id="trackCanvas" width="800" height="300"></canvas>
+    </section>
+
+    <section class="info" aria-labelledby="info-heading">
+      <h2 id="info-heading">Overview</h2>
+      <p>The goal of this static site is to let users feel the thrill of racing in a simulated track. This demo implements the features from the design: choose difficulty, choose area, and make the car go faster by pressing the accelerator multiple times.</p>
+
+      <h3>Features</h3>
+      <ul>
+        <li>Choose difficulty mode for the race</li>
+        <li>Choose the area you are racing in</li>
+        <li>Press the accelerator repeatedly to increase speed</li>
+      </ul>
+
+      <h3>Goals</h3>
+      <ul>
+        <li>Short-term: add animations and sound effects</li>
+        <li>Long-term: make this playable offline and widely accessible</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>Built from design in <code>design.md</code> — static demo.</small>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
