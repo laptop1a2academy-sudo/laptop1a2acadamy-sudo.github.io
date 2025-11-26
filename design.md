@@ -1,29 +1,31 @@
+# Project Title
 
+This is my website.
 
+## Description
 
+this is about me
 
-#    CAR SPACE.COM
+## Features
 
-## :rocket:the overview of this website is that people can race with ai driven cars  
+- About me 
+  - I have a older brother
+  - I'm ten
+  - I'm in fifth grade
+- Sports 
+   - I play tennis
+   - table tennis
+   - basketball
+- Art 
+  -  I paint and draw  
+  -  I dance
+  - Instruments 
+  -  I play violin
 
- 
+# Fun Animation
+  - Create an animated of a cat
 
-## :sparkles: Features
-
-*   **Feature 1:**  people can choose the hardness mode of their choice for the race 
-*   **Feature 2:**  people can choose the area the are racing in
- 
-*   **Feature 3:** people can make the car go faster by pressing it mutiple times 
-
-##   /span>  Goals
-
-*   **Short-term Goal:**  to add more animations and sound effects.
-*   **Long-term Goal:** to make this a very popular website where everyone can play on it (even offline) 
-
-## :bulb: Technical Design
-
-### Architecture
- this is a simple static website where people can feel the thrill of racing in a simulated version of a race track and more areas 
-
-
-
+## Project Architecture
+  - This is a static website with some animation
+## Technical Details
+  - Use fun colors and images a 10 year old would like as the background color of he website
